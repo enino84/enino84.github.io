@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Elias D. Nino-Ruiz — Curriculum Vitae</title>
+<style>
+@font-face { font-family: "Bricolage"; src: url("fonts/BricolageGrotesque[opsz,wdth,wght].ttf") format("truetype"); font-weight: 200 800; }
+@font-face { font-family: "SourceSerif"; src: url("fonts/SourceSerif4[opsz,wght].ttf") format("truetype"); font-weight: 200 900; }
+@font-face { font-family: "PlexMono"; src: url("fonts/IBMPlexMono-Regular.ttf") format("truetype"); font-weight: 400; }
+@font-face { font-family: "PlexMono"; src: url("fonts/IBMPlexMono-Medium.ttf") format("truetype"); font-weight: 500; }
+
+:root{
+  --ink:#0E1A1C; --ink-2:#2E4245; --muted:#6E8285;
+  --line:#D5DCD9; --deep:#0C1F22; --accent:#1F6F78; --amber:#C08A22;
+}
+
+@page { size: Letter; margin: 0; }
+@page :first { margin: 0; }
+
+*{ box-sizing: border-box; }
+html,body{ margin:0; padding:0; }
+body{
+  font-family:"SourceSerif", Georgia, serif;
+  font-size:9.6pt; line-height:1.45; color:var(--ink);
+  background:#fff;
+  hyphens:auto; -webkit-hyphens:auto;
+}
+
+.page-pad{ padding: 0 0.72in 0.62in; }
+
+/* ---------- Masthead ---------- */
+.mast{
+  background:var(--deep); color:#E8EDEC;
+  padding: 0.62in 0.72in 0.5in;
+  margin-bottom: 0.34in;
+}
+.mast h1{
+  font-family:"Bricolage", sans-serif; font-weight:700;
+  font-size:27pt; line-height:1; letter-spacing:-.02em;
+  margin:0 0 5pt; color:#fff;
+  font-variation-settings:"wdth" 92;
+}
+.mast .role{
+  font-family:"PlexMono", monospace; font-size:7.6pt; letter-spacing:.14em;
+  text-transform:uppercase; color:var(--amber); margin:0 0 11pt;
+}
+.mast .contact{
+  font-family:"PlexMono", monospace; font-size:7.6pt; line-height:1.85;
+  color:#B9C8C7; margin:0;
+  display:flex; flex-wrap:wrap; gap:2pt 16pt;
+}
+.mast .contact a{ color:#DDE7E6; text-decoration:none; }
+.mast .contact .site a{ color:var(--amber); }
+
+/* ---------- Sections ---------- */
+h2{
+  font-family:"Bricolage", sans-serif; font-weight:600;
+  font-size:11.5pt; letter-spacing:-.01em; color:var(--ink);
+  margin: 17pt 0 7pt; padding-bottom: 3pt;
+  border-bottom:1.2pt solid var(--ink);
+  break-after: avoid;
+}
+h2:first-of-type{ margin-top:0; }
+
+.lede{ text-align:justify; margin:0 0 4pt; color:var(--ink-2); }
+
+/* ---------- Entry with date gutter ---------- */
+.entry{
+  display:grid; grid-template-columns: 1.02in 1fr; gap: 0 12pt;
+  margin-bottom: 9pt;
+}
+.entry .when{
+  font-family:"PlexMono", monospace; font-size:7.4pt; line-height:1.5;
+  color:var(--muted); padding-top:1.6pt; letter-spacing:.01em;
+}
+.entry .what{ min-width:0; }
+.entry .title{
+  font-family:"Bricolage", sans-serif; font-weight:600; font-size:10pt;
+  letter-spacing:-.005em; margin:0 0 1pt; color:var(--ink);
+}
+.entry .sub{ font-size:9pt; color:var(--ink-2); margin:0 0 3pt; font-style:italic; }
+.entry ul{ margin:2pt 0 0; padding-left:11pt; }
+.entry li{ margin-bottom:1.6pt; text-align:justify; }
+.entry li::marker{ color:var(--accent); }
+
+.entry--nodate{ grid-template-columns: 1fr; }
+.entry--tight{ margin-bottom:5pt; break-inside:avoid; }
+.entry .title{ break-after:avoid; }
+.entry .sub{ break-after:avoid; }
+.entry li{ break-inside:avoid; }
+h2 + .note, h2 + .entry, h2 + .lede{ break-before:avoid; }
+
+/* ---------- Simple lists ---------- */
+ul.plain{ margin:0 0 4pt; padding-left:12pt; }
+ul.plain li{ margin-bottom:2.4pt; text-align:justify; overflow-wrap:anywhere; }
+ul.plain li::marker{ color:var(--accent); }
+
+/* ---------- Skills grid ---------- */
+.skills{ display:grid; grid-template-columns: 0.98in 1fr; gap: 4pt 12pt; }
+.skills dt{
+  font-family:"PlexMono", monospace; font-size:7.2pt; letter-spacing:.07em;
+  text-transform:uppercase; color:var(--accent); padding-top:1.6pt;
+}
+.skills dd{ margin:0; font-size:9.2pt; color:var(--ink-2); }
+
+/* ---------- Publications ---------- */
+ol.pubs{ margin:0; padding-left:13pt; }
+ol.pubs li{ margin-bottom:4pt; text-align:justify; }
+ol.pubs li::marker{ font-family:"PlexMono", monospace; font-size:7.5pt; color:var(--muted); }
+.venue{ font-style:italic; }
+.me{ font-weight:600; }
+a{ color:var(--accent); text-decoration:none; }
+
+footer.fine{
+  margin-top:16pt; padding-top:6pt; border-top:.7pt solid var(--line);
+  font-family:"PlexMono", monospace; font-size:7pt; color:var(--muted);
+  display:flex; justify-content:space-between;
+}
+</style>
+</head>
+<body>
+
+<div class="mast">
+  <h1>El&iacute;as D. Ni&ntilde;o-Ruiz, Ph.D.</h1>
+  <p class="role">Computational Scientist &middot; Associate Professor &middot; Data &amp; AI Consultant</p>
+  <p class="contact">
+    <span>elias.d.nino@gmail.com</span>
+    <span>enino@uninorte.edu.co</span>
+    <span>+57 300 539 7765</span>
+    <span>Barranquilla, Colombia</span>
+    <span class="site"><a href="https://enino84.github.io/">https://enino84.github.io/</a></span>
+  </p>
+</div>
+
+<div class="page-pad">
+
+<h2>Profile</h2>
+<p class="lede">Computational scientist working across two tracks that feed each other. In research, I build ensemble-based data assimilation methods that correct numerical forecasts using noisy observations, with 78 peer-reviewed works and open-source packages behind them. In industry, I work as a consultant in data engineering, data science and applied AI: production data platforms on AWS, GCP and Azure, forecasting models, and LLM and agent systems shipped end to end.</p>
+<p class="lede">Full publication record, software and teaching material: <a href="https://enino84.github.io/">https://enino84.github.io/</a></p>
+
+<h2>Education</h2>
+
+<div class="entry entry--tight">
+  <div class="when">2011 &ndash; 2015</div>
+  <div class="what">
+    <p class="title">Ph.D. in Computer Science and Applications</p>
+    <p class="sub">Virginia Polytechnic Institute and State University, USA</p>
+    <p style="margin:0">Thesis: <em>Efficient Formulation and Implementation of Ensemble Based Methods in Data Assimilation</em>. Advisor: Prof. Adrian Sandu. GPA 3.63/4.0.</p>
+  </div>
+</div>
+
+<div class="entry entry--tight">
+  <div class="when">2009 &ndash; 2010</div>
+  <div class="what">
+    <p class="title">M.Sc. in Industrial Engineering</p>
+    <p class="sub">Universidad del Norte, Colombia</p>
+    <p style="margin:0">Thesis: A novel algorithm based on deterministic finite automata for the mono-objective symmetric travelling salesman problem. GPA 4.45/5.0.</p>
+  </div>
+</div>
+
+<div class="entry entry--tight">
+  <div class="when">2007 &ndash; 2009</div>
+  <div class="what">
+    <p class="title">M.Sc. in Systems Engineering</p>
+    <p class="sub">Universidad del Norte, Colombia</p>
+    <p style="margin:0">Thesis: MODS, a metaheuristic of deterministic swapping for multi-objective combinatorial optimization. GPA 4.28/5.0.</p>
+  </div>
+</div>
+
+<div class="entry entry--tight">
+  <div class="when">2002 &ndash; 2007</div>
+  <div class="what">
+    <p class="title">B.Sc. in Systems Engineering</p>
+    <p class="sub">Universidad del Norte, Colombia</p>
+    <p style="margin:0">Thesis: Numerical methods for multivariate optimization. GPA 4.02/5.0.</p>
+  </div>
+</div>
+
+<h2>Academic Appointments</h2>
+
+<div class="entry">
+  <div class="when">2018 &ndash; present</div>
+  <div class="what">
+    <p class="title">Associate Professor, Department of Computer Science</p>
+    <p class="sub">Universidad del Norte, Barranquilla, Colombia</p>
+    <ul>
+      <li>Chair of the Department of Computer Science, 2018 to 2023.</li>
+      <li>Director of the Applied Math and Computer Science Laboratory (AML-CS) since 2017.</li>
+      <li>Undergraduate teaching: algorithms and complexity, optimization, data mining, computational solutions to engineering problems.</li>
+      <li>Graduate teaching: data assimilation, optimization theory, non-linear optimization, data mining.</li>
+      <li>Supervision of undergraduate and graduate students in data assimilation, data science and data engineering.</li>
+    </ul>
+  </div>
+</div>
+
+<div class="entry entry--tight">
+  <div class="when">2016 &ndash; 2017</div>
+  <div class="what">
+    <p class="title">Assistant Professor, Department of Computer Science</p>
+    <p class="sub">Universidad del Norte, Barranquilla, Colombia</p>
+  </div>
+</div>
+
+<div class="entry entry--tight">
+  <div class="when">04/2020 &ndash; 10/2021</div>
+  <div class="what">
+    <p class="title">Visiting Instructor, Data Assimilation (graduate)</p>
+    <p class="sub">Universidad EAFIT, Colombia</p>
+  </div>
+</div>
+
+<div class="entry entry--tight">
+  <div class="when">08/2015 &ndash; 12/2015</div>
+  <div class="what">
+    <p class="title">Instructor, Numerical Methods</p>
+    <p class="sub">Virginia Tech, USA</p>
+  </div>
+</div>
+
+<div class="entry entry--tight">
+  <div class="when">06/2014 &ndash; 07/2014</div>
+  <div class="what">
+    <p class="title">Engineering / Technical Scholar</p>
+    <p class="sub">Lawrence Livermore National Laboratory, USA</p>
+  </div>
+</div>
+
+<div class="entry entry--tight">
+  <div class="when">06/2013 &ndash; 08/2013</div>
+  <div class="what">
+    <p class="title">Givens Associate</p>
+    <p class="sub">Argonne National Laboratory, USA. Covariance matrix design for time-dependent wind energy potential estimation.</p>
+  </div>
+</div>
+
+<div class="entry entry--tight">
+  <div class="when">07/2011 &ndash; 12/2015</div>
+  <div class="what">
+    <p class="title">Research Assistant, Computational Science Laboratory</p>
+    <p class="sub">Virginia Tech, USA. Data assimilation methods for weather forecasting in Python, Fortran and C/C++.</p>
+  </div>
+</div>
+
+<div class="entry entry--tight">
+  <div class="when">06/2007 &ndash; 06/2011</div>
+  <div class="what">
+    <p class="title">Instructor, Department of Systems Engineering</p>
+    <p class="sub">Universidad del Norte, Colombia</p>
+  </div>
+</div>
+
+<h2>Industry Experience (Consulting)</h2>
+
+<div class="entry entry--nodate">
+  <div class="what">
+    <p class="title">Technical Lead</p>
+    <p class="sub">Data architecture and AI platform assessment</p>
+    <ul>
+      <li>Built a Python discovery toolkit probing the compliance, admin and analytics surfaces of two major generative-AI vendors, reporting coverage against the thirteen mandatory columns of a Silver-layer Snowflake model.</li>
+      <li>Implemented credential-type detection by key prefix before the first API call, so a run of 401s is never misread as missing data; access diagnosis dropped from days to minutes.</li>
+      <li>Designed an evidence status scheme separating what was verified live from what was inherited from earlier documentation, preventing pipelines being built on unvalidated assumptions.</li>
+      <li>Identified the granularity mismatch that redefined the workstream's scope: vendor analytics APIs return daily per-user aggregates against an event-level fact table.</li>
+      <li>Ran an independent pre-pilot assessment of nine high-priority capabilities in a 3,500-seat enterprise workspace, scoring with documented evidence and verifying vendor claims through tests designed to refute them.</li>
+      <li>Built a proof-of-concept conversational intake agent on Salesforce Agentforce (pro-code), with guided requirement capture, standardised scope generation and PII guardrails, and established the reusable pattern for eight further agents.</li>
+    </ul>
+  </div>
+</div>
+
+<div class="entry entry--nodate">
+  <div class="what">
+    <p class="title">Data Engineer and Senior Data Analyst</p>
+    <p class="sub">Linear TV audience research, Nielsen panel and big data</p>
+    <ul>
+      <li>Designed and built the prepared-table layer in Snowflake between the unified Nielsen views and business queries, cutting per-question scans of tens of millions of rows to a bounded, reusable dataset across a multi-network portfolio and the full competitive cable and broadcast universe.</li>
+      <li>Implemented ~25 documented production queries for overnight summaries, series performance snapshots and competitive rankers, each parameterised with dynamic defaults, no pinned dates and its own validation case.</li>
+      <li>Resolved Nielsen integrity problems silently doubling metrics: panel and big-data overlap at the currency cutover, duplicate with/without-VCR rows per telecast, and double-registered ACM streams.</li>
+      <li>Implemented broadcast-day chronology anchored at 6:00am so post-midnight telecasts sort within their own night, and established that a Nielsen month is not a calendar month.</li>
+      <li>Validated against the client's official rankers and overnight summaries at telecast level, documenting every difference by its methodological cause rather than adjusting it; surfaced a ranker averaging flat instead of weighting by minutes and an inherited telecast floor dropping series silently.</li>
+      <li>Built a resolution layer turning natural-language questions into verified parameters, handling Nielsen's 25-character program-name truncation and free-text season codes, with an explicit contract for when the answer does not exist.</li>
+    </ul>
+  </div>
+</div>
+
+<div class="entry entry--nodate">
+  <div class="what">
+    <p class="title">Technical Services Lead</p>
+    <p class="sub">Research information management platform, higher education</p>
+    <ul>
+      <li>Lead an eight-person technical services team owning the data-loading platform behind a research information management product used by 200+ institutions.</li>
+      <li>Led the technical discovery that reverse-engineered three undocumented subsystems writing to one Postgres backend: 204 client-specific PHP autoloads, 88 Matillion pipelines and a Python desktop migration tool.</li>
+      <li>Audited 839,221 files and 1.13 TB across 108 tenants, surfacing roughly 1 TB of reclaimable storage and 37 institutions dormant 180+ days whose pipelines were about to be migrated at zero business value.</li>
+      <li>Escalated production risks found in code review, including an unexplained 894 GB bulk load and a hardcoded database password, each converted into a tracked remediation item.</li>
+      <li>Designed the target architecture: a batch-first FastAPI REST service on EKS with idempotency keys and audit logging, targeting a threefold throughput gain, plus a config-driven Databricks pipeline replacing 88 hand-maintained ones.</li>
+      <li>Authored the ten-week modernisation plan across five sprints, with shadow-mode cutover, equivalence QA sign-off and rollback runbooks built into every migration ticket.</li>
+    </ul>
+  </div>
+</div>
+
+<div class="entry entry--nodate">
+  <div class="what">
+    <p class="title">Staff Data Scientist</p>
+    <p class="sub">Consumer research and audience analytics</p>
+    <ul>
+      <li>Modelling on survey data at scale in Snowflake: 8.6 billion observations, ~105M users, ~3,600 syndicated questions.</li>
+      <li>Documented the ten core warehouse tables and the publisher chain, verifying every relationship and match rate against the information schema; the resulting ERD and catalogue of known traps became the team's mandatory filter standard.</li>
+      <li>Built Naive Bayes and KNN answer-imputation models with mutual-information feature selection, validated on accuracy, log-loss and Brier score.</li>
+      <li>Attacked the 98.8% sparsity of the user-by-question matrix with publisher-based imputation, extended with a Naive Bayes posterior, evaluated by total variation distance across decoding strategies and publisher levels.</li>
+      <li>Built a brand lift pipeline using KNN-imputed treatment and multiple imputation with Rubin's rules, producing lift estimates with correct variance, p-values and confidence intervals.</li>
+      <li>Built a census-weighted audience segmentation pipeline (truncated SVD, KMeans by silhouette, raking to population margins), with segment labelling automated across four LLMs in parallel under consensus selection.</li>
+      <li>Forecasting of unit sales with neural sequence models, entity and sentiment extraction from open text, and fully parallelised batch processes for large scenario sweeps.</li>
+    </ul>
+  </div>
+</div>
+
+<div class="entry entry--nodate">
+  <div class="what">
+    <p class="title">Curriculum Engineer, AI and LLM Education</p>
+    <p class="sub">Online technical education</p>
+    <ul>
+      <li>Authored ungraded labs on agentic workflows, reflection and planning, powered by GPT and Claude models, for a widely used AI course catalogue.</li>
+      <li>Designed agent pipelines in FastAPI with planning, execution and reflection loops for complex task automation.</li>
+      <li>Built and deployed agent applications including research assistants, email simulators and customer-segment builders, with tools for SQL execution and document retrieval.</li>
+      <li>Developed a research agent that analyses and summarises scientific documents through natural language, using external tools and contextual memory.</li>
+      <li>Integrated hosted LLMs into FastAPI services and deployed interactive demos for hands-on learner testing.</li>
+    </ul>
+  </div>
+</div>
+
+<div class="entry entry--nodate">
+  <div class="what">
+    <p class="title">Head of Data</p>
+    <p class="sub">E-commerce and retail analytics</p>
+    <ul>
+      <li>Led the data engineering and data science function across multiple product lines.</li>
+      <li>Enriched product catalogues with local LLMs (Mistral, Phi, TinyLlama, Gemma 2, LLaMA 2) for metadata and descriptions.</li>
+      <li>Modelled product, customer and feature relationships in Neo4j for graph-based recommendation.</li>
+      <li>Built AI agents for product recommendation and audience construction using local and hosted models.</li>
+      <li>Developed LLM systems that personalise dialogue and lift conversion across audience segments.</li>
+      <li>Near-real-time data lake enrichment with Kinesis Streams and Firehose; storage on S3 and Google Cloud Storage.</li>
+      <li>Warehousing on Redshift and BigQuery; transformation layers in dbt; pipelines in AWS Glue, GCP Dataflow and Python.</li>
+      <li>Image feature extraction via vision APIs to enrich catalogues and improve DeepFM, Apriori and graph neural network models.</li>
+      <li>Customer lifetime value models with scikit-learn and Keras.</li>
+      <li>Services published through FastAPI on custom domains; on-demand compute provisioned for model training.</li>
+    </ul>
+  </div>
+</div>
+
+<div class="entry entry--nodate">
+  <div class="what">
+    <p class="title">Senior Data Engineer / Senior Data Scientist</p>
+    <p class="sub">Freight and logistics analytics</p>
+    <ul>
+      <li>Route and path analysis for freight markets using mapping APIs, OpenStreetMap and OSRM.</li>
+      <li>Logistics visualisation and optimisation tools built with Folium, Dash and Python.</li>
+      <li>ML models and pipelines in Python, Keras, scikit-learn, pandas, NumPy and BigQuery ML, with dbt for transformation.</li>
+      <li>Reporting in Looker Studio; delivery through Docker, GitHub, REST APIs and cloud functions.</li>
+    </ul>
+  </div>
+</div>
+
+<div class="entry entry--nodate">
+  <div class="what">
+    <p class="title">Senior Data Scientist</p>
+    <p class="sub">Media and streaming measurement</p>
+    <ul>
+      <li>Ingestion and processing of S3-hosted data into Snowflake, with staging areas for reliable retrieval.</li>
+      <li>Models predicting impressions per stream, trained and deployed through Snowflake stored procedures and tasks.</li>
+      <li>Dashboards built directly in the warehouse environment with Streamlit.</li>
+    </ul>
+  </div>
+</div>
+
+<div class="entry entry--nodate">
+  <div class="what">
+    <p class="title">AI Prompt Engineer (two freelance contracts)</p>
+    <p class="sub">Model evaluation and alignment data work</p>
+    <ul>
+      <li>Evaluated and ranked model responses against defined criteria, with written justification comparing candidates and identifying failure modes.</li>
+      <li>Generated alternative responses targeting specific loss categories, including deliberately flawed responses matching realistic failure scenarios.</li>
+    </ul>
+  </div>
+</div>
+
+<div class="entry entry--nodate">
+  <div class="what">
+    <p class="title">Senior Data Engineer (part-time, three-month contract)</p>
+    <p class="sub">Database migration</p>
+    <ul>
+      <li>Data quality assessment and automated migration comparison between on-premise databases and Azure, using Azure Synapse, Python, SQLAlchemy and pyodbc.</li>
+      <li>Dimensionality reduction techniques applied to make real-time record comparison faster and more precise.</li>
+    </ul>
+  </div>
+</div>
+
+<div class="entry entry--nodate">
+  <div class="what">
+    <p class="title">Python Developer</p>
+    <p class="sub">Payroll systems</p>
+    <ul>
+      <li>Python applications generating tailored HTML and Excel payroll reports, on Azure Functions and SQL Server.</li>
+      <li>Delivery tracked through Azure DevOps with version control in GitHub.</li>
+    </ul>
+  </div>
+</div>
+
+<div class="entry entry--nodate">
+  <div class="what">
+    <p class="title">Data Engineer and Data Science Trainer</p>
+    <p class="sub">Applied data science training</p>
+    <ul>
+      <li>Led 40 project teams averaging eight members each, on three-month delivery cycles.</li>
+      <li>Built Python applications for varied markets including footwear retail and energy.</li>
+      <li>Stack: Python, Docker, REST APIs, Dash, AWS RDS, EC2 and S3, with GitHub for versioning.</li>
+    </ul>
+  </div>
+</div>
+
+<div class="entry entry--nodate">
+  <div class="what">
+    <p class="title">Data Engineering Intern</p>
+    <p class="sub">Mining sector</p>
+    <ul>
+      <li>ETL for Oracle databases and reporting built on Microsoft Access and SQL.</li>
+    </ul>
+  </div>
+</div>
+
+<h2>Technologies</h2>
+
+<dl class="skills">
+  <dt>Languages</dt><dd>Python, C/C++, Fortran, MATLAB, SQL, Go, Bash.</dd>
+  <dt>LLMs &amp; AI</dt><dd>OpenAI models, Anthropic Claude, Mistral, Phi, TinyLlama, Gemma 2, LLaMA 2, Hugging Face Transformers, spaCy, agent pipelines with planning and reflection loops.</dd>
+  <dt>ML</dt><dd>scikit-learn, Keras, pandas, NumPy, Prophet, DeepAR, DARTS, MLflow, BigQuery ML, DeepFM, graph neural networks.</dd>
+  <dt>Data eng.</dt><dd>dbt, PySpark, SQLAlchemy, AWS Glue, Kinesis, Firehose, GCP Dataflow, Azure Data Factory, Azure Synapse.</dd>
+  <dt>Warehouses</dt><dd>BigQuery, Redshift, Snowflake (Snowpark, Cortex).</dd>
+  <dt>Domain data</dt><dd>Nielsen MIT panel and big data, linear TV audience metrics, large-scale survey panels.</dd>
+  <dt>Databases</dt><dd>PostgreSQL, MySQL, SQL Server, SQLite, Neo4j.</dd>
+  <dt>Cloud</dt><dd>AWS (S3, EC2, RDS, Lambda), Google Cloud Platform, Microsoft Azure.</dd>
+  <dt>Services</dt><dd>FastAPI, Flask, Dash, Streamlit, REST APIs, Docker, cloud functions.</dd>
+  <dt>Reporting</dt><dd>Looker Studio, Streamlit dashboards, Excel.</dd>
+  <dt>Delivery</dt><dd>GitHub, Jira, Confluence, Azure DevOps, Google Colab.</dd>
+</dl>
+
+<h2>Certifications</h2>
+<ul class="plain">
+  <li>Microsoft Certified: Azure Data Fundamentals (DP-900).</li>
+  <li>Microsoft Certified: Azure Fundamentals (AZ-900).</li>
+  <li>Data Scientist certification, Correlation One.</li>
+</ul>
+
+<h2>Selected Publications</h2>
+<p class="lede" style="margin-bottom:7pt">Fifteen of 78 works. Complete record: <a href="https://enino84.github.io/publications">https://enino84.github.io/publications</a> &middot; ORCID 0000-0001-7784-8163. Google Scholar: 806 citations, h-index 15, i10-index 24.</p>
+
+<ol class="pubs">
+  <li><span class="me">Ni&ntilde;o-Ruiz, E. D.</span> (2027). Error bounds for the Kalman gain and analysis covariance of a modified-Cholesky ensemble Kalman filter with observation-space updates. <span class="venue">Journal of Computational and Applied Mathematics</span>. doi:10.1016/j.cam.2026.118340</li>
+  <li><span class="me">Ni&ntilde;o-Ruiz, E. D.</span> (2026). An ensemble Kalman filter implementation based on shrinkage estimators of the precision matrix via modified Cholesky decomposition. <span class="venue">Quarterly Journal of the Royal Meteorological Society</span>. doi:10.1002/qj.70335</li>
+  <li><span class="me">Ni&ntilde;o-Ruiz, E. D.</span> (2026). QG-Python: a reproducible 1.5-layer quasi-geostrophic modelling service with direct sparse solvers, spectral stability diagnostics and filter sensitivity data. <span class="venue">Geoscience Data Journal</span>, 13, e70107.</li>
+  <li><span class="me">Ni&ntilde;o-Ruiz, E. D.</span> (2026). PyTEDA-web: a FastAPI platform for interactive data assimilation benchmarking with real-time streaming and persistent experiment tracking. <span class="venue">SoftwareX</span>, 34, 102738.</li>
+  <li><span class="me">Ni&ntilde;o-Ruiz, E. D.</span> (2025). TEDA: a lightweight Python framework for educational data assimilation. <span class="venue">SoftwareX</span>, 31, 102297.</li>
+  <li>P&eacute;rez Rivera, J. D., Turizo, D., <span class="me">Ni&ntilde;o-Ruiz, E. D.</span>, &amp; Montoya, O. D. (2025). Improved Rosenbrock method with error estimator and Jacobian approximation using complex step. <span class="venue">Results in Applied Mathematics</span>, 27, 100629.</li>
+  <li><span class="me">Ni&ntilde;o-Ruiz, E. D.</span>, Cabarcas Arrieta, D. S., Fern&aacute;ndez Quiroz, G. R., &amp; Quintero, N. (2025). Statistical package for computing precision covariance matrices via modified Cholesky decomposition. <span class="venue">SoftwareX</span>, 30, 102125.</li>
+  <li><span class="me">Ni&ntilde;o-Ruiz, E. D.</span>, &amp; D&iacute;az-Rodr&iacute;guez, J. (2024). A 4D-EnKF method via a modified Cholesky decomposition and line search optimization for non-linear data assimilation. <span class="venue">Atmosphere</span>, 15(12), 1412.</li>
+  <li>Popov, A. A., Sandu, A., <span class="me">Ni&ntilde;o-Ruiz, E. D.</span>, &amp; Evensen, G. (2023). A stochastic covariance shrinkage approach in ensemble transform Kalman filtering. <span class="venue">Tellus A</span>, 75(1), 159&ndash;171.</li>
+  <li><span class="me">Ni&ntilde;o-Ruiz, E. D.</span>, Consuegra Ortega, R. S., &amp; Lucini, M. (2023). Ensemble based methods for leapfrog integration in the simplified parameterizations, primitive-equation dynamics model. <span class="venue">Quarterly Journal of the Royal Meteorological Society</span>, 149(751), 573&ndash;587.</li>
+  <li>L&oacute;pez-Restrepo, S., <span class="me">Ni&ntilde;o-Ruiz, E. D.</span>, Guzm&aacute;n-Reyes, L. G., Yarce, A., Pinel, N., &amp; Heemink, A. W. (2021). An efficient ensemble Kalman filter implementation via shrinkage covariance matrix estimation. <span class="venue">Computational Geosciences</span>, 25(3), 985&ndash;1003.</li>
+  <li><span class="me">Ni&ntilde;o-Ruiz, E. D.</span>, Guzm&aacute;n-Reyes, L. G., &amp; Beltr&aacute;n-Arrieta, R. (2020). An adjoint-free four-dimensional variational data assimilation method via a modified Cholesky decomposition and an iterative Woodbury matrix formula. <span class="venue">Nonlinear Dynamics</span>, 99(3), 2441&ndash;2457.</li>
+  <li><span class="me">Ni&ntilde;o-Ruiz, E. D.</span>, Sandu, A., &amp; Deng, X. (2018). An ensemble Kalman filter implementation based on modified Cholesky decomposition for inverse covariance matrix estimation. <span class="venue">SIAM Journal on Scientific Computing</span>, 40(2), A867&ndash;A886.</li>
+  <li><span class="me">Ni&ntilde;o-Ruiz, E. D.</span>, Sandu, A., &amp; Anderson, J. (2015). An efficient implementation of the ensemble Kalman filter based on an iterative Sherman&ndash;Morrison formula. <span class="venue">Statistics and Computing</span>, 25(3), 561&ndash;577.</li>
+  <li><span class="me">Ni&ntilde;o-Ruiz, E. D.</span>, &amp; Sandu, A. (2015). Ensemble Kalman filter implementations based on shrinkage covariance matrix estimation. <span class="venue">Ocean Dynamics</span>, 65(11), 1423&ndash;1439.</li>
+</ol>
+
+<h2>Open-Source Software</h2>
+<ul class="plain">
+  <li><strong>TEDA</strong>, a Python toolbox for teaching ensemble-based data assimilation: stochastic and dual EnKF, Cholesky and modified-Cholesky variants, B-localization, with Duffing, Lorenz-63 and Lorenz-96 test models. <a href="https://github.com/enino84/TEDA">github.com/enino84/TEDA</a></li>
+  <li><strong>PyTEDA-web</strong>, a FastAPI platform for interactive data assimilation benchmarking with real-time streaming and persistent experiment tracking. <a href="https://github.com/enino84/pyTEDA">github.com/enino84/pyTEDA</a></li>
+  <li><strong>QG-Python</strong>, a reproducible 1.5-layer quasi-geostrophic modelling service with direct sparse solvers and spectral stability diagnostics. <a href="https://github.com/enino84/qg-leapfrog-stability">github.com/enino84/qg-leapfrog-stability</a></li>
+  <li><strong>AMLCS-DA</strong>, a data assimilation package in Python for atmospheric general circulation models. <a href="https://github.com/enino84/AMLCS">github.com/enino84/AMLCS</a></li>
+  <li><strong>Modified Cholesky package</strong>, precision covariance matrix estimation released as a standalone statistical package.</li>
+</ul>
+
+<h2>Editorial Service and Peer Review</h2>
+<ul class="plain">
+  <li>Guest Editor, special issues of the <span class="venue">International Journal of Artificial Intelligence</span> on machine learning methods for inverse problems (2021), combinatorial optimization methods for inverse problems (2018), and combinatorial optimization (2013).</li>
+  <li>90 peer reviews for 41 publications and grants, including <span class="venue">Quarterly Journal of the Royal Meteorological Society</span> (10), <span class="venue">Soft Computing</span> (8), <span class="venue">IEEE Access</span> (6), <span class="venue">Entropy</span> (4), <span class="venue">Pure and Applied Geophysics</span> (4), <span class="venue">Monthly Weather Review</span> (3), <span class="venue">Journal of Computational Physics</span>, <span class="venue">Geoscientific Model Development</span> and <span class="venue">IEEE Transactions on Cybernetics</span>.</li>
+</ul>
+
+<h2>Teaching and Outreach</h2>
+<ul class="plain">
+  <li>Author of a free graduate course on data assimilation, with full lecture notes and Python notebooks, used in the Ph.D. programme in Systems Engineering at Universidad del Norte. <a href="https://enino84.github.io/courses/intro_data_assimilation/">enino84.github.io/courses/intro_data_assimilation</a></li>
+  <li>Keynote, EnKF Workshop 2021, NORCE Norwegian Research Centre.</li>
+  <li>Keynote, 7th International Symposium on Data Assimilation (ISDA 2019), RIKEN R-CCS, Kobe, Japan.</li>
+  <li>Invited talks for Asociaci&oacute;n de Universidades Grupo Montevideo, Universidad EAFIT and Universidad del Norte.</li>
+</ul>
+
+<h2>Awards</h2>
+<ul class="plain">
+  <li>Best Workshop Paper Award, International Conference on Computational Science (ICCS 2017), Zurich, for <em>A surrogate model based on mixtures of Taylor expansions for trust region based methods</em>.</li>
+</ul>
+
+<footer class="fine">
+  <span>El&iacute;as D. Ni&ntilde;o-Ruiz &middot; Curriculum Vitae</span>
+  <span>https://enino84.github.io/</span>
+</footer>
+
+</div>
+</body>
+</html>

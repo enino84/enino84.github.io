@@ -9,10 +9,15 @@ For a complete list, please visit my <a href="https://orcid.org/0000-0001-7784-8
 ORCID
 </a>, <a href="https://scholar.google.com/citations?user=IE8dAAgAAAAJ&hl=en" target="_blank">Google Scholar</a>, and <a href="https://www.scopus.com/authid/detail.uri?authorId=36603283600" target="_blank">SCOPUS</a> profiles.
 
+## 2027
+
+1. `Nino-Ruiz, E.D.` (2027). _Error bounds for the Kalman gain and analysis covariance of a modified-Cholesky ensemble Kalman filter with observation-space updates_. **Journal of Computational and Applied Mathematics**, Elsevier. <a href="https://doi.org/10.1016/j.cam.2026.118340" target="_blank">https://doi.org/10.1016/j.cam.2026.118340</a>
+
 ## 2026
 
-1. `Nino-Ruiz, E.D.` (2026). _PyTEDA-web: A FastAPI platform for interactive data assimilation benchmarking with real-time streaming and persistent experiment tracking_. **SoftwareX**, Elsevier, 34, 102738. <a href="https://doi.org/10.1016/j.softx.2026.102738" target="_blank">https://doi.org/10.1016/j.softx.2026.102738</a>
-2. _Language development and inequality in early childhood: a study in Caribbean Colombian contexts_ (2026). **Vulnerable Children and Youth Studies**, Taylor & Francis. <a href="https://doi.org/10.1080/17450128.2026.2646858" target="_blank">https://doi.org/10.1080/17450128.2026.2646858</a>
+1. `Nino-Ruiz, E.D.` (2026). _An ensemble Kalman filter implementation based on shrinkage estimators of the precision matrix via modified Cholesky decomposition_. **Quarterly Journal of the Royal Meteorological Society**, RMetS. <a href="https://doi.org/10.1002/qj.70335" target="_blank">https://doi.org/10.1002/qj.70335</a>
+2. `Nino-Ruiz, E.D.` (2026). _QG-Python: A reproducible 1.5-layer quasi-geostrophic modelling service with direct sparse solvers, spectral stability diagnostics and filter sensitivity data_. **Geoscience Data Journal**, 13, e70107. <a href="https://doi.org/10.1002/gdj3.70107" target="_blank">https://doi.org/10.1002/gdj3.70107</a>
+3. `Nino-Ruiz, E.D.` (2026). _PyTEDA-web: A FastAPI platform for interactive data assimilation benchmarking with real-time streaming and persistent experiment tracking_. **SoftwareX**, Elsevier, 34, 102738. <a href="https://doi.org/10.1016/j.softx.2026.102738" target="_blank">https://doi.org/10.1016/j.softx.2026.102738</a>
 
 ## 2025
 

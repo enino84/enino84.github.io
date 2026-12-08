@@ -27,4 +27,5 @@ exclude:
   - Clientes_AC.csv
   - README.md
   - LEEME.md
+  - cv-source
   - vendor
