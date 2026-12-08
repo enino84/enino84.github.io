@@ -390,19 +390,42 @@ a:hover { color: var(--ink); }
 
 /* ---------- Software cards ---------- */
 
-.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.2rem; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 1.1rem; }
 .card {
   background: var(--surface); border: 1px solid var(--line);
-  padding: 1.5rem; border-radius: var(--radius);
+  padding: 1.35rem 1.45rem 1.25rem; border-radius: var(--radius);
   display: flex; flex-direction: column;
+  transition: border-color .18s ease, box-shadow .18s ease;
 }
-.card__tag {
-  font-family: var(--f-mono); font-size: .66rem; letter-spacing: .12em;
-  text-transform: uppercase; color: var(--accent); margin-bottom: .6rem;
+.card:hover { border-color: #BFCCC7; box-shadow: 0 16px 34px -26px rgba(14,26,28,.5); }
+
+.card__head { display: grid; grid-template-columns: auto 1fr; gap: 0 .8rem;
+              align-items: center; margin-bottom: .9rem; }
+.card__mark { color: var(--accent); display: flex; }
+.card h3 { font-family: var(--f-display); font-weight: 600; font-size: 1.2rem;
+           letter-spacing: -.015em; margin: 0; line-height: 1.1;
+           font-variation-settings: "wdth" 94; }
+.card__kind { font-family: var(--f-mono); font-size: .66rem; color: var(--muted);
+              display: block; margin-top: .18rem; }
+
+/* no element selectors here: a `.card p` rule outranks these class rules
+   and silently kills the margins, including the auto that pins the links down */
+.card__desc {
+  margin: 0 0 1rem; font-size: .93rem; line-height: 1.55; color: var(--ink-2);
+  hyphens: none; -webkit-hyphens: none;
 }
-.card h3 { font-family: var(--f-display); font-size: 1.12rem; margin: 0 0 .5rem; font-weight: 600; }
-.card p { margin: 0 0 1rem; font-size: .94rem; color: var(--ink-2); }
-.card__links { margin-top: auto; display: flex; gap: 1rem; font-family: var(--f-mono); font-size: .76rem; }
+.card__run {
+  margin: 0 0 .95rem; padding: .5rem .7rem;
+  font-family: var(--f-mono); font-size: .73rem; color: #DCEBE9;
+  background: var(--deep); border-radius: 6px;
+  overflow-x: auto; white-space: nowrap;
+}
+.card__run b { color: var(--amber); font-weight: 400; margin-right: .4rem; }
+.card__links {
+  margin: auto 0 0; padding-top: .15rem;
+  display: flex; flex-wrap: wrap; gap: .9rem;
+  font-family: var(--f-mono); font-size: .75rem;
+}
 
 /* ---------- Gallery ---------- */
 

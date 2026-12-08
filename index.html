@@ -215,44 +215,59 @@ description: Elías D. Niño-Ruiz, Ph.D. Associate Professor of Computer Science
 
     <div class="cards">
       <article class="card">
-        <p class="card__tag">Teaching toolbox · Python</p>
-        <h3>TEDA</h3>
-        <p>An object-oriented toolbox for teaching ensemble-based data assimilation: stochastic EnKF, dual formulations, Cholesky and modified-Cholesky variants, B-localization, with Duffing, Lorenz-63 and Lorenz-96 as test models and built-in error diagnostics.</p>
+      <div class="card__head">
+        <span class="card__mark"><svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.25" aria-hidden="true"><path d="M2 14c4 0 5-7 9-7s4 7 9 7 4-5 6-5" opacity=".45"/><path d="M2 17c4 0 5-9 9-9s5 11 9 11 3-6 6-6" opacity=".45"/><path d="M2 11c4 0 5-5 9-5s4 9 9 9 3-7 6-7"/><circle cx="11" cy="6" r="2" fill="currentColor" stroke="none"/></svg></span>
+        <span><h3>TEDA</h3><span class="card__kind">Teaching toolbox</span></span>
+      </div>
+        <p class="card__desc">An object-oriented toolbox for teaching ensemble-based data assimilation: stochastic EnKF, dual formulations, Cholesky and modified-Cholesky variants, B-localization, with Duffing, Lorenz-63 and Lorenz-96 as test models.</p>
+        <p class="card__run"><b>$</b>pip install pyteda</p>
         <p class="card__links"><a href="{{ '/software/TEDA' | relative_url }}">About</a><a href="https://github.com/enino84/TEDA" rel="noopener">GitHub</a><a href="https://doi.org/10.1016/j.softx.2025.102297" rel="noopener">Paper</a></p>
       </article>
 
       <article class="card">
-        <p class="card__tag">Benchmarking platform · FastAPI</p>
-        <h3>PyTEDA-web</h3>
-        <p>A web platform for interactive data assimilation benchmarking, with real-time streaming of experiment output and persistent experiment tracking so runs can be compared later.</p>
+      <div class="card__head">
+        <span class="card__mark"><svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.25" aria-hidden="true"><rect x="2" y="4" width="24" height="20" rx="2.5"/><path d="M2 9.5h24"/><circle cx="5.4" cy="6.7" r=".9" fill="currentColor" stroke="none"/><path d="M6 19l4-5 3.5 3L18 12l4 4" stroke-linejoin="round"/></svg></span>
+        <span><h3>PyTEDA-web</h3><span class="card__kind">Benchmarking platform</span></span>
+      </div>
+        <p class="card__desc">A web platform for interactive data assimilation benchmarking, with real-time streaming of experiment output and persistent experiment tracking so runs can be compared later.</p>
         <p class="card__links"><a href="https://github.com/enino84/pyteda-web" rel="noopener">GitHub</a><a href="https://doi.org/10.1016/j.softx.2026.102738" rel="noopener">Paper</a></p>
       </article>
 
       <article class="card">
-        <p class="card__tag">Model · Python</p>
-        <h3>QG-Python</h3>
-        <p>A 1.5-layer quasi-geostrophic model with a direct sparse Helmholtz solver and RK4, Dormand-Prince and Leapfrog integrators under one API, plus the stability and filter-sensitivity diagnostics that say how far you can push each one.</p>
+      <div class="card__head">
+        <span class="card__mark"><svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.25" aria-hidden="true"><path d="M14 2.5c7 1.5 11 6 11 11.5S21 24 14 25.5 3 19.5 3 14 7 4 14 2.5Z" opacity=".4"/><path d="M14 6.5c4.4 1 7 3.6 7 7.5s-2.6 6.5-7 7.5-7-3.6-7-7.5 2.6-6.5 7-7.5Z" opacity=".7"/><ellipse cx="14" cy="14" rx="2.8" ry="3.4"/></svg></span>
+        <span><h3>QG-Python</h3><span class="card__kind">Model</span></span>
+      </div>
+        <p class="card__desc">A 1.5-layer quasi-geostrophic model with a direct sparse Helmholtz solver and RK4, Dormand-Prince and Leapfrog integrators under one API, plus the stability and filter-sensitivity diagnostics that say how far you can push each one.</p>
+        <p class="card__run"><b>$</b>pip install qg-python</p>
         <p class="card__links"><a href="https://github.com/enino84/qg-leapfrog-stability" rel="noopener">GitHub</a><a href="https://doi.org/10.1002/gdj3.70107" rel="noopener">Paper</a><a href="https://doi.org/10.5281/zenodo.22168803" rel="noopener">Dataset</a></p>
       </article>
 
       <article class="card">
-        <p class="card__tag">Model · Python</p>
-        <h3>swesphere</h3>
-        <p>Shallow-water equations on the rotating sphere: small enough to experiment with, documented enough to compare against, with three reproducible flow regimes and a container to rerun them. Paper under review.</p>
+      <div class="card__head">
+        <span class="card__mark"><svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.25" aria-hidden="true"><circle cx="14" cy="14" r="11.5"/><path d="M3.4 9.5h21.2M2.5 14h23M3.4 18.5h21.2" opacity=".45"/><path d="M3.9 11.2c3.5 2.6 7 2.6 10 0s6.6-2.6 10 0" stroke-width="1.7"/></svg></span>
+        <span><h3>swesphere</h3><span class="card__kind">Model</span></span>
+      </div>
+        <p class="card__desc">Shallow-water equations on the rotating sphere: small enough to experiment with, documented enough to compare against, with three reproducible flow regimes and a container to rerun them. Paper under review.</p>
+        <p class="card__run"><b>$</b>pip install swesphere</p>
         <p class="card__links"><a href="https://github.com/enino84/swesphere" rel="noopener">GitHub</a><a href="https://doi.org/10.5281/zenodo.23355448" rel="noopener">Zenodo</a></p>
       </article>
 
       <article class="card">
-        <p class="card__tag">Research package · Python</p>
-        <h3>AMLCS-DA</h3>
-        <p>Data assimilation for atmospheric general circulation models. This is the package the lab uses for SPEEDY experiments at operational-ish resolutions.</p>
+      <div class="card__head">
+        <span class="card__mark"><svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M14 3.2 25.5 8 14 12.8 2.5 8 14 3.2Z"/><path d="M2.5 13.6 14 18.4l11.5-4.8" opacity=".6"/><path d="M2.5 19.2 14 24l11.5-4.8" opacity=".35"/></svg></span>
+        <span><h3>AMLCS-DA</h3><span class="card__kind">Research package</span></span>
+      </div>
+        <p class="card__desc">Data assimilation for atmospheric general circulation models. This is the package the lab uses for SPEEDY experiments at operational-ish resolutions.</p>
         <p class="card__links"><a href="https://github.com/enino84/AMLCS" rel="noopener">GitHub</a><a href="https://doi.org/10.1016/j.softx.2023.101374" rel="noopener">Paper</a><a href="https://aml-cs.github.io/" rel="noopener">AML-CS</a></p>
       </article>
 
       <article class="card">
-        <p class="card__tag">Statistical package</p>
-        <h3>Modified Cholesky</h3>
-        <p>Precision (inverse covariance) matrix estimation via modified Cholesky decomposition, packaged for reuse outside our own experiments.</p>
+      <div class="card__head">
+        <span class="card__mark"><svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.1" aria-hidden="true"><rect x="2.5" y="2.5" width="23" height="23" rx="1.5"/><path d="M2.5 2.5 25.5 25.5" opacity=".45"/><g fill="currentColor" stroke="none"><rect x="5" y="9" width="3" height="3" rx=".5"/><rect x="5" y="14.5" width="3" height="3" rx=".5"/><rect x="10.5" y="14.5" width="3" height="3" rx=".5"/><rect x="5" y="20" width="3" height="3" rx=".5"/><rect x="10.5" y="20" width="3" height="3" rx=".5"/><rect x="16" y="20" width="3" height="3" rx=".5"/></g></svg></span>
+        <span><h3>aml_pred_assim</h3><span class="card__kind">Statistical package</span></span>
+      </div>
+        <p class="card__desc">Precision matrix estimation via modified Cholesky decomposition, built from Copernicus climate fields and packaged for reuse outside our own experiments.</p>
         <p class="card__links"><a href="https://github.com/Dysaca22/aml_pred_assim" rel="noopener">GitHub</a><a href="https://doi.org/10.1016/j.softx.2025.102125" rel="noopener">Paper</a></p>
       </article>
     </div>
