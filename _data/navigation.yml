@@ -16,6 +16,16 @@
   dropdown:
     - name: TEDA, teaching toolbox for ensemble data assimilation
       link: /software/TEDA
+    - name: PyTEDA-web, benchmarking platform
+      link: https://aml-cs.github.io/software/pyteda/
+    - name: QG-Python, quasi-geostrophic model
+      link: https://aml-cs.github.io/software/qg-python/
+    - name: swesphere, shallow water on the sphere
+      link: https://aml-cs.github.io/software/swesphere/
+    - name: AMLCS-DA, data assimilation for AT-GCMs
+      link: https://aml-cs.github.io/software/#amlcs-da
+    - name: aml_pred_assim, modified Cholesky precision matrices
+      link: https://github.com/Dysaca22/aml_pred_assim
 - name: Teaching
   link: /#teaching
   dropdown:

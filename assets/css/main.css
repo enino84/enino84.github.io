@@ -139,6 +139,7 @@ a:hover { color: var(--ink); }
   color: var(--ink-2); text-decoration: none; border-radius: var(--radius-sm);
 }
 .nav__menu a:hover { background: var(--paper); color: var(--ink); }
+.nav__ext { color: var(--muted); font-size: .85em; }
 
 .nav__burger {
   display: none;

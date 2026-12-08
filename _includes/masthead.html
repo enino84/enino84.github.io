@@ -18,7 +18,8 @@
             <li><a href="{{ item.link | relative_url }}">{{ item.name }}: overview</a></li>
             {%- endif %}
             {%- for sub in item.dropdown %}
-            <li><a href="{{ sub.link | relative_url }}">{{ sub.name }}</a></li>
+            {%- assign ext = false %}{%- if sub.link contains "://" %}{%- assign ext = true %}{%- endif %}
+            <li><a href="{% if ext %}{{ sub.link }}{% else %}{{ sub.link | relative_url }}{% endif %}"{% if ext %} target="_blank" rel="noopener"{% endif %}>{{ sub.name }}{% if ext %} <span class="nav__ext" aria-hidden="true">&#8599;</span>{% endif %}</a></li>
             {%- endfor %}
           </ul>
         </li>
